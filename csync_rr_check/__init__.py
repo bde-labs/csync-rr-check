@@ -1,0 +1,1 @@
+"""Offline CSYNC presentation checker."""
